@@ -112,3 +112,45 @@
     letter-spacing: -1.2px;
   }
 }
+
+
+
+
+/* FX Growth Partners — remove Growth in Motion containers */
+
+/* Remove the large outer panel */
+.orbit-panel {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Remove the individual platform cards */
+.orbit-node {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  outline: none !important;
+}
+
+/* Remove any decorative borders on the cards */
+.orbit-node::before,
+.orbit-node::after {
+  display: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove the LIVE VISUAL indicator */
+.live-indicator {
+  display: none !important;
+}
+
+/* Keep the heading clean */
+.orbit-heading {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}

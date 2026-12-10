@@ -51,3 +51,45 @@
     font-size: 15px;
   }
 }
+
+/* FX Growth Partners — larger header logo */
+
+/* Desktop */
+.brand {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 12px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 76px !important;
+  height: auto !important;
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-size: 25px !important;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  white-space: nowrap;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .brand {
+    gap: 9px;
+  }
+
+  .brand-mark {
+    width: 60px !important;
+    height: auto !important;
+  }
+
+  .brand-name {
+    font-size: 19px !important;
+    letter-spacing: -0.8px;
+  }
+}

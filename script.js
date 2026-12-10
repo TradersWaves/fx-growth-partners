@@ -100,7 +100,7 @@ document.getElementById('year').textContent =
   new Date().getFullYear();
 
 // Contact form configuration.
-const CONTACT_EMAIL = 'REPLACE_WITH_YOUR_BUSINESS_EMAIL';
+const CONTACT_EMAIL = 'jonathannewman15@gmail.com';
 
 document.getElementById('contactForm')?.addEventListener('submit', event => {
   event.preventDefault();

@@ -52,48 +52,34 @@
   }
 }
 
-/* FX Growth Partners — larger header logo */
+
+/* FX Growth Partners — 50% larger header logo */
 
 /* Desktop */
 .brand {
   display: inline-flex !important;
   align-items: center;
-  gap: 12px;
+  gap: 18px;
   width: auto;
   flex-shrink: 0;
 }
 
 .brand-mark {
-  width: 76px !important;
+  width: 114px !important;
   height: auto !important;
   display: block;
   flex-shrink: 0;
 }
 
 .brand-name {
-  font-size: 25px !important;
+  font-size: 37.5px !important;
   font-weight: 800;
-  letter-spacing: -1.2px;
+  letter-spacing: -1.8px;
   white-space: nowrap;
 }
 
-/* Mobile */
-@media (max-width: 700px) {
-  .brand {
-    gap: 9px;
-  }
-
-  .brand-mark {
-    width: 60px !important;
-    height: auto !important;
-  }
-
-  .brand-name {
-    font-size: 19px !important;
-    letter-spacing: -0.8px;
-  }
-}
-.brand-wordmark {
+/* Company name and underline */
+.brand-name-wrap {
   position: relative;
   display: inline-block;
   padding-bottom: 17px;
@@ -108,4 +94,21 @@
   overflow: visible;
   filter: drop-shadow(0 0 4px rgba(0, 210, 255, 0.65));
   pointer-events: none;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .brand {
+    gap: 13.5px;
+  }
+
+  .brand-mark {
+    width: 90px !important;
+    height: auto !important;
+  }
+
+  .brand-name {
+    font-size: 28.5px !important;
+    letter-spacing: -1.2px;
+  }
 }

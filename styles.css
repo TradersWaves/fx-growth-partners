@@ -2,3 +2,52 @@
 @media(max-width:980px){.hero{grid-template-columns:1fr;gap:48px;padding-top:75px}.hero-copy{max-width:720px}.orbit-panel{width:min(720px,100%);margin:0 auto}.intro-grid,.network-grid,.lounge-grid,.contact{gap:45px}.nav-links{gap:20px}.brand{width:270px;max-width:42vw}.service-card{padding:23px 20px}.service-card p{min-height:88px}}
 @media(max-width:700px){.section-wrap{width:calc(100% - 36px)}.site-header{width:calc(100% - 36px);height:72px}.brand{width:230px;max-width:68vw}.menu-toggle{display:flex;flex-direction:column;gap:6px;padding:10px}.menu-toggle span{width:23px;height:2px;background:#d8efff}.nav-links{display:none;position:absolute;top:71px;left:-18px;right:-18px;background:#071832;border-bottom:1px solid var(--line);padding:22px;flex-direction:column;align-items:stretch;gap:20px}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{padding-top:64px;padding-bottom:55px;min-height:auto}.hero h1{font-size:48px;letter-spacing:-2px}.hero-lead{font-size:15px}.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.hero-proof{margin-top:35px}.orbit-panel{min-height:420px}.orbit-node{min-width:130px;padding:7px;gap:7px}.node-icon{width:29px;height:29px}.node-data strong{font-size:15px}.node-name{font-size:6px}.node-data small{font-size:7px}.node-x{left:3%;top:15%}.node-discord{right:2%;top:20%}.node-instagram{left:2%;bottom:13%}.node-telegram{right:2%;bottom:11%}.orbit-outer{width:91%;height:48%}.orbit-inner{width:65%;height:34%}.orbit-core{width:112px;height:112px}.visual-note{font-size:7px}.intro,.services,.industries{padding-top:80px;padding-bottom:80px}.intro-grid,.network-grid,.lounge-grid,.contact{grid-template-columns:1fr;gap:28px}.intro-grid{margin-top:24px}.intro h2,.section-top h2,.industries h2,.lounge-copy h2,.network-section h2{font-size:37px;letter-spacing:-1.8px}.network-section,.lounge-section{padding:78px 0}.network-grid{gap:25px}.section-top{display:block;margin-bottom:35px}.section-top>p{margin-top:20px}.service-grid{grid-template-columns:1fr 1fr}.service-card{min-height:280px;padding:20px 15px}.service-card h3{font-size:15px}.service-card p{font-size:11px;min-height:115px}.lounge-visual{height:330px;order:2}.lounge-copy{order:1}.lounge-card{width:90%;padding:16px}.floating-label{font-size:8px;padding:9px}.label-one{right:-4px;top:20px}.label-two{left:-3px;bottom:20px}.industries h2{margin-bottom:28px}.industry-list span{font-size:10px;padding:12px}.approach{padding-bottom:80px}.steps{grid-template-columns:1fr 1fr;gap:25px 15px;border-top:0}.step{border-top:1px solid rgba(91,165,239,.28);padding-top:17px}.step:before{top:-4px}.step p{max-width:100%}.cta-inner{padding-top:58px;padding-bottom:58px;display:block}.cta-inner h2{font-size:38px}.button-light{margin-top:18px}.contact{padding-top:80px;padding-bottom:80px}.form-row{grid-template-columns:1fr}.footer-main{flex-wrap:wrap;gap:10px 18px}.footer-main p{width:100%;order:3}.footer-x{font-size:10px}.footer-bottom{flex-direction:column;gap:10px}.ticker-track{gap:23px}.ticker-track span{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* FX Growth Partners — inline brand identity */
+.brand {
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 53px;
+  height: 43px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-family: Manrope, sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: -1.1px;
+  color: #f4f8ff;
+}
+
+.brand-name span {
+  color: #20c4ed;
+}
+
+@media (max-width: 980px) {
+  .brand-mark {
+    width: 47px;
+  }
+  .brand-name {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 700px) {
+  .brand-mark {
+    width: 40px;
+    height: 36px;
+  }
+  .brand-name {
+    font-size: 15px;
+  }
+}

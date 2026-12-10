@@ -161,14 +161,61 @@
 
     <section class="contact section-wrap" id="contact">
       <div class="contact-intro"><div class="section-kicker">05 / TALK TO OUR TEAM</div><h2>Let's talk about<br><span class="gradient-text">your firm's growth.</span></h2><p>Are you building, launching or scaling a prop firm or brokerage? Tell us about your business and the growth you want to achieve.</p><div class="contact-social"><a href="https://x.com/FXGrowthPartner" target="_blank" rel="noopener">𝕏 &nbsp; @FXGrowthPartner <span>↗</span></a></div></div>
-      <form class="contact-form" id="contactForm">
-        <div class="form-row"><label>Your name<input name="name" type="text" placeholder="Full name" required></label><label>Work email<input name="email" type="email" placeholder="you@company.com" required></label></div>
-        <label>Company name<input name="company" type="text" placeholder="Your company"></label>
-        <label>What does your firm need help with?<select name="interest" required><option value="" disabled selected>Select an area</option><option>Audience growth</option><option>Discord community development</option><option>Influencer & affiliate network</option><option>Social media management</option><option>Strategic partnerships</option><option>Full growth strategy</option><option>Something else</option></select></label>
-        <label>Tell us a little about your goals<textarea name="message" rows="4" placeholder="Tell us about your prop firm or brokerage, your current trader audience and what you want to improve."></textarea></label>
-        <button class="button button-primary submit-button" type="submit">Prepare enquiry <span>↗</span></button>
-        <p class="form-note" id="formNote">Submitting prepares an email in your email app. No information is sent until you choose to send it.</p>
-      </form>
+    
+<form class="contact-form" id="contactForm">
+
+  <div class="form-row">
+    <label>
+      Your name
+      <input name="name" type="text"
+        placeholder="Full name" required>
+    </label>
+
+    <label>
+      Work email
+      <input name="email" type="email"
+        placeholder="you@company.com" required>
+    </label>
+  </div>
+
+  <label>
+    Prop firm / Broker name
+    <input name="company" type="text"
+      placeholder="Your firm's name" required>
+  </label>
+
+  <div class="contact-choice">
+    <span class="choice-heading">How would you like to get started?</span>
+
+    <label class="choice-option">
+      <input type="radio" name="next_step"
+        value="Book a call first" required>
+      <span>
+        <strong>Book a call first</strong>
+        <small>Let's discuss your firm's growth opportunities.</small>
+      </span>
+    </label>
+
+    <label class="choice-option">
+      <input type="radio" name="next_step"
+        value="Get a copy of our offer first">
+      <span>
+        <strong>Get a copy of our offer first</strong>
+        <small>Send me your growth proposal for my firm.</small>
+      </span>
+    </label>
+  </div>
+
+  <button class="button button-primary submit-button" type="submit">
+    Submit enquiry <span>↗</span>
+  </button>
+
+  <p class="form-note" id="formNote">
+    We'll review your enquiry and get back to you.
+  </p>
+
+</form>
+
     </section>
   </main>
 

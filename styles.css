@@ -93,3 +93,19 @@
     letter-spacing: -0.8px;
   }
 }
+.brand-wordmark {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 17px;
+}
+
+.brand-underline {
+  position: absolute;
+  left: -3%;
+  bottom: 0;
+  width: 106%;
+  height: 16px;
+  overflow: visible;
+  filter: drop-shadow(0 0 4px rgba(0, 210, 255, 0.65));
+  pointer-events: none;
+}

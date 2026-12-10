@@ -14,9 +14,43 @@
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="FX Growth Partners home">
-      <img src="assets/fx-growth-partners-logo.webp" alt="FX Growth Partners">
-    </a>
+    
+<a class="brand" href="#home" aria-label="FX Growth Partners home">
+  <svg class="brand-mark" viewBox="0 0 100 70" role="img" aria-label="Rising growth bars and arrow">
+    <defs>
+      <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#1687ff"/>
+        <stop offset="100%" stop-color="#003cba"/>
+      </linearGradient>
+      <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#37efff"/>
+        <stop offset="100%" stop-color="#009bdc"/>
+      </linearGradient>
+      <linearGradient id="growthArrow" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0%" stop-color="#9bff20"/>
+        <stop offset="100%" stop-color="#00c83d"/>
+      </linearGradient>
+    </defs>
+
+    <rect x="5" y="48" width="13" height="19" rx="2" fill="url(#barBlue)"/>
+    <ellipse cx="11.5" cy="48" rx="6.5" ry="2.5" fill="#258dff"/>
+
+    <rect x="24" y="38" width="13" height="29" rx="2" fill="url(#barCyan)"/>
+    <ellipse cx="30.5" cy="38" rx="6.5" ry="2.5" fill="#52f1ff"/>
+
+    <rect x="43" y="28" width="13" height="39" rx="2" fill="url(#barBlue)"/>
+    <ellipse cx="49.5" cy="28" rx="6.5" ry="2.5" fill="#258dff"/>
+
+    <rect x="62" y="17" width="13" height="50" rx="2" fill="url(#barCyan)"/>
+    <ellipse cx="68.5" cy="17" rx="6.5" ry="2.5" fill="#52f1ff"/>
+
+    <path d="M3 43 C29 36 52 24 72 5" fill="none" stroke="url(#growthArrow)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M66 5 L83 0 L79 18 Z" fill="#27e83c"/>
+  </svg>
+
+  <span class="brand-name">FX<span>Growth</span>Partners</span>
+</a>
+
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#about">About</a><a href="#services">What we do</a><a href="#lounge">Traders' Lounge</a><a href="#approach">Our approach</a>

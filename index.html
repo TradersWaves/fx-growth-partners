@@ -70,136 +70,46 @@
       <a href="#about">About</a><a href="#services">What we do</a><a href="#lounge">Traders' Lounge</a><a href="#approach">Our approach</a>
       <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
     </nav>
-
   </header>
 
-  <!-- FX Growth Partners: miniature trading world -->
-  <section class="trading-world" aria-label="People working in the trading industry">
-    <svg class="trading-art-definitions" aria-hidden="true">
-      <defs>
-        <!-- Trader working at a laptop -->
-        <symbol id="tw-laptop" viewBox="0 0 64 58">
-          <g class="tw-person">
-            <circle cx="19" cy="12" r="5" class="tw-head"/>
-            <path d="M17 19 L25 23 L28 34 L20 37 L15 28 Z" class="tw-body"/>
-            <path d="M21 23 L32 32 L38 32" class="tw-limb"/>
-            <path d="M17 36 L14 48 L23 48 L26 37" class="tw-limb"/>
-            <path d="M13 25 L9 36" class="tw-limb"/>
-          </g>
-          <path d="M32 29 L54 29 L54 43 L32 43 Z" class="tw-screen"/>
-          <path d="M29 45 L58 45 L55 48 L32 48 Z" class="tw-fill"/>
-          <path d="M35 36 L40 33 L44 38 L50 32" class="tw-chart"/>
-        </symbol>
+  <!-- Lightweight illustrative market tape: inline SVG, no external image or chart library. -->
+  <div class="market-tape" role="img" aria-label="Illustrative animated blue candlestick market chart. Prices are decorative and are not live market data.">
+    <div class="market-tape-track" aria-hidden="true">
+      <svg class="market-tape-chart" viewBox="0 0 1120 46" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="candleUp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9beaff"/><stop offset="1" stop-color="#1687ed"/></linearGradient>
+          <linearGradient id="candleDown" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#48b8ef"/><stop offset="1" stop-color="#0757b8"/></linearGradient>
+          <linearGradient id="tapeFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06132f" stop-opacity="0"/><stop offset=".08" stop-color="#06132f" stop-opacity=".18"/><stop offset=".92" stop-color="#06132f" stop-opacity=".18"/><stop offset="1" stop-color="#06132f" stop-opacity="0"/></linearGradient>
+        </defs>
+        <g stroke="#397cb8" stroke-opacity=".12" stroke-width="1"><path d="M0 9H1120M0 23H1120M0 37H1120" stroke-dasharray="2 7"/></g>
+        <g stroke-linecap="round">
+          <g stroke="#68cfff" stroke-width="1.2" fill="url(#candleUp)"><path d="M24 13V34M58 7V28M92 16V39M126 5V24M160 12V36M194 9V31M228 18V40M262 4V27M296 12V34M330 7V25M364 15V39M398 3V24M432 11V33M466 8V29M500 14V40M534 5V26M568 12V35M602 7V27M636 16V41M670 4V25M704 11V33M738 8V28M772 13V38M806 5V24M840 12V34M874 8V29M908 15V40M942 4V26M976 11V33M1010 7V28M1044 14V39M1078 5V25"/></g>
+          <g stroke-width="1" fill="url(#candleUp)"><rect x="20" y="20" width="8" height="8" rx=".6"/><rect x="54" y="14" width="8" height="9" rx=".6"/><rect x="122" y="10" width="8" height="8" rx=".6"/><rect x="190" y="16" width="8" height="9" rx=".6"/><rect x="258" y="11" width="8" height="10" rx=".6"/><rect x="326" y="13" width="8" height="7" rx=".6"/><rect x="394" y="9" width="8" height="9" rx=".6"/><rect x="462" y="15" width="8" height="8" rx=".6"/><rect x="530" y="10" width="8" height="9" rx=".6"/><rect x="598" y="14" width="8" height="8" rx=".6"/><rect x="666" y="10" width="8" height="8" rx=".6"/><rect x="734" y="17" width="8" height="9" rx=".6"/><rect x="802" y="10" width="8" height="8" rx=".6"/><rect x="870" y="14" width="8" height="8" rx=".6"/><rect x="938" y="9" width="8" height="9" rx=".6"/><rect x="1006" y="15" width="8" height="8" rx=".6"/><rect x="1074" y="10" width="8" height="8" rx=".6"/></g>
+          <g stroke="#2d9fe3" stroke-width="1.2" fill="url(#candleDown)"><path d="M41 8V31M75 13V37M109 5V28M143 14V40M177 4V27M211 12V35M245 7V31M279 15V39M313 4V27M347 12V36M381 6V29M415 14V40M449 5V26M483 12V36M517 6V31M551 14V39M585 4V27M619 12V35M653 6V30M687 15V40M721 4V27M755 12V36M789 6V30M823 14V40M857 5V28M891 12V35M925 6V31M959 14V40M993 4V27M1027 12V36M1061 6V30M1095 13V39"/></g>
+          <g fill="url(#candleDown)"><rect x="37" y="17" width="8" height="8" rx=".6"/><rect x="71" y="22" width="8" height="8" rx=".6"/><rect x="105" y="13" width="8" height="8" rx=".6"/><rect x="139" y="21" width="8" height="9" rx=".6"/><rect x="173" y="12" width="8" height="8" rx=".6"/><rect x="207" y="20" width="8" height="8" rx=".6"/><rect x="241" y="17" width="8" height="9" rx=".6"/><rect x="275" y="22" width="8" height="8" rx=".6"/><rect x="309" y="12" width="8" height="9" rx=".6"/><rect x="343" y="19" width="8" height="9" rx=".6"/><rect x="377" y="15" width="8" height="8" rx=".6"/><rect x="411" y="22" width="8" height="8" rx=".6"/><rect x="445" y="11" width="8" height="9" rx=".6"/><rect x="479" y="19" width="8" height="8" rx=".6"/><rect x="513" y="14" width="8" height="9" rx=".6"/><rect x="547" y="22" width="8" height="8" rx=".6"/><rect x="581" y="11" width="8" height="9" rx=".6"/><rect x="615" y="18" width="8" height="9" rx=".6"/><rect x="649" y="13" width="8" height="8" rx=".6"/><rect x="683" y="23" width="8" height="8" rx=".6"/><rect x="717" y="11" width="8" height="9" rx=".6"/><rect x="751" y="19" width="8" height="8" rx=".6"/><rect x="785" y="14" width="8" height="8" rx=".6"/><rect x="819" y="22" width="8" height="8" rx=".6"/><rect x="853" y="12" width="8" height="9" rx=".6"/><rect x="887" y="19" width="8" height="8" rx=".6"/><rect x="921" y="15" width="8" height="8" rx=".6"/><rect x="955" y="22" width="8" height="8" rx=".6"/><rect x="989" y="11" width="8" height="9" rx=".6"/><rect x="1023" y="19" width="8" height="8" rx=".6"/><rect x="1057" y="14" width="8" height="8" rx=".6"/><rect x="1091" y="22" width="8" height="8" rx=".6"/></g>
+        </g>
+        <rect width="1120" height="46" fill="url(#tapeFade)"/>
+        <g fill="#76bde9" fill-opacity=".62" font-family="Arial,sans-serif" font-size="6.5" letter-spacing=".7"><text x="8" y="44">EUR/USD 1.0842</text><text x="300" y="44">NAS100 18,420</text><text x="610" y="44">XAU/USD 2,345.6</text><text x="925" y="44">SIMULATED FEED</text></g>
+      </svg>
+      <svg class="market-tape-chart" aria-hidden="true" viewBox="0 0 1120 46" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="candleUp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9beaff"/><stop offset="1" stop-color="#1687ed"/></linearGradient>
+          <linearGradient id="candleDown" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#48b8ef"/><stop offset="1" stop-color="#0757b8"/></linearGradient>
+          <linearGradient id="tapeFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06132f" stop-opacity="0"/><stop offset=".08" stop-color="#06132f" stop-opacity=".18"/><stop offset=".92" stop-color="#06132f" stop-opacity=".18"/><stop offset="1" stop-color="#06132f" stop-opacity="0"/></linearGradient>
+        </defs>
+        <g stroke="#397cb8" stroke-opacity=".12" stroke-width="1"><path d="M0 9H1120M0 23H1120M0 37H1120" stroke-dasharray="2 7"/></g>
+        <g stroke-linecap="round">
+          <g stroke="#68cfff" stroke-width="1.2" fill="url(#candleUp)"><path d="M24 13V34M58 7V28M92 16V39M126 5V24M160 12V36M194 9V31M228 18V40M262 4V27M296 12V34M330 7V25M364 15V39M398 3V24M432 11V33M466 8V29M500 14V40M534 5V26M568 12V35M602 7V27M636 16V41M670 4V25M704 11V33M738 8V28M772 13V38M806 5V24M840 12V34M874 8V29M908 15V40M942 4V26M976 11V33M1010 7V28M1044 14V39M1078 5V25"/></g>
+          <g stroke-width="1" fill="url(#candleUp)"><rect x="20" y="20" width="8" height="8" rx=".6"/><rect x="54" y="14" width="8" height="9" rx=".6"/><rect x="122" y="10" width="8" height="8" rx=".6"/><rect x="190" y="16" width="8" height="9" rx=".6"/><rect x="258" y="11" width="8" height="10" rx=".6"/><rect x="326" y="13" width="8" height="7" rx=".6"/><rect x="394" y="9" width="8" height="9" rx=".6"/><rect x="462" y="15" width="8" height="8" rx=".6"/><rect x="530" y="10" width="8" height="9" rx=".6"/><rect x="598" y="14" width="8" height="8" rx=".6"/><rect x="666" y="10" width="8" height="8" rx=".6"/><rect x="734" y="17" width="8" height="9" rx=".6"/><rect x="802" y="10" width="8" height="8" rx=".6"/><rect x="870" y="14" width="8" height="8" rx=".6"/><rect x="938" y="9" width="8" height="9" rx=".6"/><rect x="1006" y="15" width="8" height="8" rx=".6"/><rect x="1074" y="10" width="8" height="8" rx=".6"/></g>
+          <g stroke="#2d9fe3" stroke-width="1.2" fill="url(#candleDown)"><path d="M41 8V31M75 13V37M109 5V28M143 14V40M177 4V27M211 12V35M245 7V31M279 15V39M313 4V27M347 12V36M381 6V29M415 14V40M449 5V26M483 12V36M517 6V31M551 14V39M585 4V27M619 12V35M653 6V30M687 15V40M721 4V27M755 12V36M789 6V30M823 14V40M857 5V28M891 12V35M925 6V31M959 14V40M993 4V27M1027 12V36M1061 6V30M1095 13V39"/></g>
+          <g fill="url(#candleDown)"><rect x="37" y="17" width="8" height="8" rx=".6"/><rect x="71" y="22" width="8" height="8" rx=".6"/><rect x="105" y="13" width="8" height="8" rx=".6"/><rect x="139" y="21" width="8" height="9" rx=".6"/><rect x="173" y="12" width="8" height="8" rx=".6"/><rect x="207" y="20" width="8" height="8" rx=".6"/><rect x="241" y="17" width="8" height="9" rx=".6"/><rect x="275" y="22" width="8" height="8" rx=".6"/><rect x="309" y="12" width="8" height="9" rx=".6"/><rect x="343" y="19" width="8" height="9" rx=".6"/><rect x="377" y="15" width="8" height="8" rx=".6"/><rect x="411" y="22" width="8" height="8" rx=".6"/><rect x="445" y="11" width="8" height="9" rx=".6"/><rect x="479" y="19" width="8" height="8" rx=".6"/><rect x="513" y="14" width="8" height="9" rx=".6"/><rect x="547" y="22" width="8" height="8" rx=".6"/><rect x="581" y="11" width="8" height="9" rx=".6"/><rect x="615" y="18" width="8" height="9" rx=".6"/><rect x="649" y="13" width="8" height="8" rx=".6"/><rect x="683" y="23" width="8" height="8" rx=".6"/><rect x="717" y="11" width="8" height="9" rx=".6"/><rect x="751" y="19" width="8" height="8" rx=".6"/><rect x="785" y="14" width="8" height="8" rx=".6"/><rect x="819" y="22" width="8" height="8" rx=".6"/><rect x="853" y="12" width="8" height="9" rx=".6"/><rect x="887" y="19" width="8" height="8" rx=".6"/><rect x="921" y="15" width="8" height="8" rx=".6"/><rect x="955" y="22" width="8" height="8" rx=".6"/><rect x="989" y="11" width="8" height="9" rx=".6"/><rect x="1023" y="19" width="8" height="8" rx=".6"/><rect x="1057" y="14" width="8" height="8" rx=".6"/><rect x="1091" y="22" width="8" height="8" rx=".6"/></g>
+        </g>
+        <rect width="1120" height="46" fill="url(#tapeFade)"/>
+        <g fill="#76bde9" fill-opacity=".62" font-family="Arial,sans-serif" font-size="6.5" letter-spacing=".7"><text x="8" y="44">EUR/USD 1.0842</text><text x="300" y="44">NAS100 18,420</text><text x="610" y="44">XAU/USD 2,345.6</text><text x="925" y="44">SIMULATED FEED</text></g>
+      </svg>
 
-        <!-- Trader studying a chart -->
-        <symbol id="tw-chart" viewBox="0 0 64 58">
-          <rect x="34" y="5" width="25" height="31" rx="2" class="tw-screen"/>
-          <path d="M38 29 L43 23 L47 26 L53 15" class="tw-chart"/>
-          <g class="tw-person">
-            <circle cx="18" cy="12" r="5" class="tw-head"/>
-            <path d="M16 19 L24 20 L28 34 L17 36 L13 26 Z" class="tw-body"/>
-            <path d="M22 22 L33 14 L38 14" class="tw-limb"/>
-            <path d="M15 35 L12 49 M23 35 L27 49" class="tw-limb"/>
-            <path d="M14 23 L8 34" class="tw-limb"/>
-          </g>
-        </symbol>
-
-        <!-- Trader using a phone -->
-        <symbol id="tw-phone" viewBox="0 0 64 58">
-          <g class="tw-person">
-            <circle cx="24" cy="10" r="5" class="tw-head"/>
-            <path d="M20 17 L29 18 L32 35 L18 35 Z" class="tw-body"/>
-            <path d="M20 21 L13 29 L17 34" class="tw-limb"/>
-            <path d="M29 21 L36 27 L34 31" class="tw-limb"/>
-            <path d="M21 35 L18 49 M29 35 L33 49" class="tw-limb"/>
-          </g>
-          <rect x="34" y="25" width="8" height="15" rx="2" class="tw-screen"/>
-          <path d="M36 29 L40 29 M36 32 L40 32" class="tw-chart"/>
-        </symbol>
-
-        <!-- Trader at multiple monitors -->
-        <symbol id="tw-monitors" viewBox="0 0 64 58">
-          <g class="tw-person">
-            <circle cx="13" cy="12" r="5" class="tw-head"/>
-            <path d="M10 19 L20 19 L24 34 L10 34 Z" class="tw-body"/>
-            <path d="M18 22 L28 28 L31 28" class="tw-limb"/>
-            <path d="M12 34 L10 48 M20 34 L23 48" class="tw-limb"/>
-          </g>
-          <rect x="29" y="10" width="15" height="21" rx="2" class="tw-screen"/>
-          <rect x="46" y="15" width="15" height="16" rx="2" class="tw-screen"/>
-          <path d="M32 25 L36 20 L39 23 L42 17 M48 26 L52 21 L56 24 L59 19" class="tw-chart"/>
-          <path d="M36 32 L36 36 M53 32 L53 36 M30 37 L61 37" class="tw-limb"/>
-        </symbol>
-
-        <!-- Trader discussing a strategy -->
-        <symbol id="tw-strategy" viewBox="0 0 64 58">
-          <g class="tw-person">
-            <circle cx="14" cy="13" r="5" class="tw-head"/>
-            <path d="M10 20 L19 20 L23 34 L9 34 Z" class="tw-body"/>
-            <path d="M18 23 L27 28 L32 25" class="tw-limb"/>
-            <path d="M11 34 L9 48 M20 34 L23 48" class="tw-limb"/>
-          </g>
-          <g class="tw-person tw-person-second">
-            <circle cx="47" cy="13" r="5" class="tw-head"/>
-            <path d="M43 20 L52 20 L56 34 L42 34 Z" class="tw-body"/>
-            <path d="M43 24 L34 29 L31 26" class="tw-limb"/>
-            <path d="M44 34 L42 48 M53 34 L56 48" class="tw-limb"/>
-          </g>
-        </symbol>
-
-        <!-- Candlestick chart separator -->
-        <symbol id="tw-candles" viewBox="0 0 55 48">
-          <path d="M9 5 V42 M22 3 V39 M35 7 V44 M47 2 V35" class="tw-chart"/>
-          <rect x="5" y="17" width="8" height="13" rx="1" class="tw-candle"/>
-          <rect x="18" y="10" width="8" height="16" rx="1" class="tw-candle-alt"/>
-          <rect x="31" y="22" width="8" height="13" rx="1" class="tw-candle"/>
-          <rect x="43" y="8" width="8" height="17" rx="1" class="tw-candle-alt"/>
-        </symbol>
-      </defs>
-    </svg>
-
-    <div class="trading-world-track">
-      <div class="trading-world-group">
-        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-phone"/></svg>
-        <svg class="trading-scene"><use href="#tw-chart"/></svg>
-        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
-        <svg class="trading-scene"><use href="#tw-chart"/></svg>
-        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
-        <svg class="trading-scene"><use href="#tw-phone"/></svg>
-        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-chart"/></svg>
-      </div>
-
-      <!-- Identical copy makes the animation loop seamlessly -->
-      <div class="trading-world-group" aria-hidden="true">
-        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-phone"/></svg>
-        <svg class="trading-scene"><use href="#tw-chart"/></svg>
-        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
-        <svg class="trading-scene"><use href="#tw-chart"/></svg>
-        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
-        <svg class="trading-scene"><use href="#tw-phone"/></svg>
-        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
-        <svg class="trading-scene"><use href="#tw-candles"/></svg>
-        <svg class="trading-scene"><use href="#tw-chart"/></svg>
-      </div>
     </div>
-  </section>
-
-  <main>
-
+  </div>
 
   <main>
     <section class="hero section-wrap" id="home">

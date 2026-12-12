@@ -270,29 +270,3 @@
   font-weight: 400;
   letter-spacing: 0;
 }
-
-
-/* Running trader crowd: transparent canvas layered into the existing hero. */
-.hero { position: relative; isolation: isolate; }
-.hero-copy, .orbit-panel { position: relative; z-index: 3; }
-.crowd-flow-canvas {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  overflow: visible;
-}
-.orbit-core.crowd-arrival {
-  animation: crowd-core-pulse .48s ease-out;
-}
-@keyframes crowd-core-pulse {
-  0% { box-shadow: 0 0 50px rgba(0,119,255,.23), inset 0 0 24px rgba(48,156,255,.14); }
-  45% { box-shadow: 0 0 78px rgba(35,181,255,.55), inset 0 0 34px rgba(48,196,255,.28); }
-  100% { box-shadow: 0 0 50px rgba(0,119,255,.23), inset 0 0 24px rgba(48,156,255,.14); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .crowd-flow-canvas { display: none !important; }
-  .orbit-core.crowd-arrival { animation: none !important; }
-}

@@ -70,7 +70,136 @@
       <a href="#about">About</a><a href="#services">What we do</a><a href="#lounge">Traders' Lounge</a><a href="#approach">Our approach</a>
       <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
     </nav>
+
   </header>
+
+  <!-- FX Growth Partners: miniature trading world -->
+  <section class="trading-world" aria-label="People working in the trading industry">
+    <svg class="trading-art-definitions" aria-hidden="true">
+      <defs>
+        <!-- Trader working at a laptop -->
+        <symbol id="tw-laptop" viewBox="0 0 64 58">
+          <g class="tw-person">
+            <circle cx="19" cy="12" r="5" class="tw-head"/>
+            <path d="M17 19 L25 23 L28 34 L20 37 L15 28 Z" class="tw-body"/>
+            <path d="M21 23 L32 32 L38 32" class="tw-limb"/>
+            <path d="M17 36 L14 48 L23 48 L26 37" class="tw-limb"/>
+            <path d="M13 25 L9 36" class="tw-limb"/>
+          </g>
+          <path d="M32 29 L54 29 L54 43 L32 43 Z" class="tw-screen"/>
+          <path d="M29 45 L58 45 L55 48 L32 48 Z" class="tw-fill"/>
+          <path d="M35 36 L40 33 L44 38 L50 32" class="tw-chart"/>
+        </symbol>
+
+        <!-- Trader studying a chart -->
+        <symbol id="tw-chart" viewBox="0 0 64 58">
+          <rect x="34" y="5" width="25" height="31" rx="2" class="tw-screen"/>
+          <path d="M38 29 L43 23 L47 26 L53 15" class="tw-chart"/>
+          <g class="tw-person">
+            <circle cx="18" cy="12" r="5" class="tw-head"/>
+            <path d="M16 19 L24 20 L28 34 L17 36 L13 26 Z" class="tw-body"/>
+            <path d="M22 22 L33 14 L38 14" class="tw-limb"/>
+            <path d="M15 35 L12 49 M23 35 L27 49" class="tw-limb"/>
+            <path d="M14 23 L8 34" class="tw-limb"/>
+          </g>
+        </symbol>
+
+        <!-- Trader using a phone -->
+        <symbol id="tw-phone" viewBox="0 0 64 58">
+          <g class="tw-person">
+            <circle cx="24" cy="10" r="5" class="tw-head"/>
+            <path d="M20 17 L29 18 L32 35 L18 35 Z" class="tw-body"/>
+            <path d="M20 21 L13 29 L17 34" class="tw-limb"/>
+            <path d="M29 21 L36 27 L34 31" class="tw-limb"/>
+            <path d="M21 35 L18 49 M29 35 L33 49" class="tw-limb"/>
+          </g>
+          <rect x="34" y="25" width="8" height="15" rx="2" class="tw-screen"/>
+          <path d="M36 29 L40 29 M36 32 L40 32" class="tw-chart"/>
+        </symbol>
+
+        <!-- Trader at multiple monitors -->
+        <symbol id="tw-monitors" viewBox="0 0 64 58">
+          <g class="tw-person">
+            <circle cx="13" cy="12" r="5" class="tw-head"/>
+            <path d="M10 19 L20 19 L24 34 L10 34 Z" class="tw-body"/>
+            <path d="M18 22 L28 28 L31 28" class="tw-limb"/>
+            <path d="M12 34 L10 48 M20 34 L23 48" class="tw-limb"/>
+          </g>
+          <rect x="29" y="10" width="15" height="21" rx="2" class="tw-screen"/>
+          <rect x="46" y="15" width="15" height="16" rx="2" class="tw-screen"/>
+          <path d="M32 25 L36 20 L39 23 L42 17 M48 26 L52 21 L56 24 L59 19" class="tw-chart"/>
+          <path d="M36 32 L36 36 M53 32 L53 36 M30 37 L61 37" class="tw-limb"/>
+        </symbol>
+
+        <!-- Trader discussing a strategy -->
+        <symbol id="tw-strategy" viewBox="0 0 64 58">
+          <g class="tw-person">
+            <circle cx="14" cy="13" r="5" class="tw-head"/>
+            <path d="M10 20 L19 20 L23 34 L9 34 Z" class="tw-body"/>
+            <path d="M18 23 L27 28 L32 25" class="tw-limb"/>
+            <path d="M11 34 L9 48 M20 34 L23 48" class="tw-limb"/>
+          </g>
+          <g class="tw-person tw-person-second">
+            <circle cx="47" cy="13" r="5" class="tw-head"/>
+            <path d="M43 20 L52 20 L56 34 L42 34 Z" class="tw-body"/>
+            <path d="M43 24 L34 29 L31 26" class="tw-limb"/>
+            <path d="M44 34 L42 48 M53 34 L56 48" class="tw-limb"/>
+          </g>
+        </symbol>
+
+        <!-- Candlestick chart separator -->
+        <symbol id="tw-candles" viewBox="0 0 55 48">
+          <path d="M9 5 V42 M22 3 V39 M35 7 V44 M47 2 V35" class="tw-chart"/>
+          <rect x="5" y="17" width="8" height="13" rx="1" class="tw-candle"/>
+          <rect x="18" y="10" width="8" height="16" rx="1" class="tw-candle-alt"/>
+          <rect x="31" y="22" width="8" height="13" rx="1" class="tw-candle"/>
+          <rect x="43" y="8" width="8" height="17" rx="1" class="tw-candle-alt"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <div class="trading-world-track">
+      <div class="trading-world-group">
+        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-phone"/></svg>
+        <svg class="trading-scene"><use href="#tw-chart"/></svg>
+        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
+        <svg class="trading-scene"><use href="#tw-chart"/></svg>
+        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
+        <svg class="trading-scene"><use href="#tw-phone"/></svg>
+        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-chart"/></svg>
+      </div>
+
+      <!-- Identical copy makes the animation loop seamlessly -->
+      <div class="trading-world-group" aria-hidden="true">
+        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-phone"/></svg>
+        <svg class="trading-scene"><use href="#tw-chart"/></svg>
+        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
+        <svg class="trading-scene"><use href="#tw-chart"/></svg>
+        <svg class="trading-scene"><use href="#tw-laptop"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-strategy"/></svg>
+        <svg class="trading-scene"><use href="#tw-phone"/></svg>
+        <svg class="trading-scene"><use href="#tw-monitors"/></svg>
+        <svg class="trading-scene"><use href="#tw-candles"/></svg>
+        <svg class="trading-scene"><use href="#tw-chart"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <main>
+
 
   <main>
     <section class="hero section-wrap" id="home">

@@ -270,3 +270,44 @@
   font-weight: 400;
   letter-spacing: 0;
 }
+
+/* =========================================
+   FX GROWTH PARTNERS — SCROLL REVEAL
+   Lightweight, responsive section animation
+========================================= */
+
+.has-scroll-reveal .scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 34px, 0) scale(0.99);
+  transition:
+    opacity 650ms ease,
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.has-scroll-reveal .scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  pointer-events: auto;
+}
+
+/* Slightly softer movement on smaller screens */
+@media (max-width: 700px) {
+  .has-scroll-reveal .scroll-reveal {
+    transform: translate3d(0, 22px, 0) scale(0.995);
+    transition:
+      opacity 550ms ease,
+      transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+/* Accessibility: respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .has-scroll-reveal .scroll-reveal,
+  .has-scroll-reveal .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    pointer-events: auto;
+  }
+}

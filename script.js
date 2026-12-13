@@ -134,3 +134,68 @@ ${data.get('message')}`
   window.location.href =
     `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
 });
+
+/* =========================================
+   FX GROWTH PARTNERS — SCROLL REVEAL
+   Uses native IntersectionObserver.
+   No external libraries or dependencies.
+========================================= */
+
+(() => {
+  // Respect accessibility preferences.
+  if (
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    return;
+  }
+
+  // Browser compatibility fallback.
+  if (!('IntersectionObserver' in window)) {
+    return;
+  }
+
+  // Select the main website sections.
+  const sections = document.querySelectorAll(`
+    main > .intro,
+    main > .network-section,
+    main > .services,
+    main > .lounge-section,
+    main > .industries,
+    main > .approach,
+    main > .cta-band,
+    main > .contact
+  `);
+
+  if (!sections.length) return;
+
+  // Enable the animation styles.
+  document.documentElement.classList.add('has-scroll-reveal');
+
+  // Prepare the sections.
+  sections.forEach(section => {
+    section.classList.add('scroll-reveal');
+  });
+
+  // Watch the visitor's scrolling position.
+  const revealObserver = new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        entry.target.classList.toggle(
+          'is-visible',
+          entry.isIntersecting
+        );
+      });
+    },
+    {
+      root: null,
+      rootMargin: '-12% 0px -12% 0px',
+      threshold: 0
+    }
+  );
+
+  // Observe every selected section.
+  sections.forEach(section => {
+    revealObserver.observe(section);
+  });
+
+})();
